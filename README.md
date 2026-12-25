@@ -25,8 +25,9 @@ I'm always curious about what's possible, comfortable learning as I go, and inte
 | [Expense-Tracker](https://github.com/ialishbaimran30/Expense-Tracker) | A web application to manage expenses and track financial records. | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/Expense-Tracker?style=social) |
 | [Task-Manager](https://github.com/ialishbaimran30/Task-Manager) | A student-focused application for organizing and managing tasks. | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/Task-Manager?style=social) |
 | [AI-Disaster-Chatbox](https://github.com/ialishbaimran30/AI-Disaster-Chatbox) | An AI-based chatbot for disaster-related assistance and guidance. | Python | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/AI-Disaster-Chatbox?style=social) |
-| [AI Desktop Assistant]((https://github.com/IffaZainab/ai-desktop-assistant)) | A desktop assistant that uses voice commands to interact with the system and automate everyday tasks. | Python | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
-| [UniVoice – Complaint Portal]([YOUR_COMPLAINT_PORTAL_REPO_LINK](https://github.com/ialishbaimran30/Complaint-Portal)) | A complaint management platform where students can submit and track complaints. *(In Progress)* | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
+| [AI Desktop Assistant](https://github.com/IffaZainab/ai-desktop-assistant) | A desktop assistant that uses voice commands to interact with the system and automate everyday tasks. | Python | ![Stars](https://img.shields.io/github/stars/IffaZainab/ai-desktop-assistant?style=social) |
+| [UniVoice – Complaint Portal](https://github.com/ialishbaimran30/Complaint-Portal) | A complaint management platform where students can submit and track complaints. *(In Progress)* | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/Complaint-Portal?style=social) |
+
 
 <p align="center">
   <a href="https://github.com/ialishbaimran30?tab=repositories">
