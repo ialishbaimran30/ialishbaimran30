@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-<!--
-**ialishbaimran30/ialishbaimran30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 I'm a Computer Engineering student at UET who enjoys building software, exploring new technologies, and figuring out how things work beyond the surface.
 
 My main interests lie in software development, artificial intelligence, machine learning, and computer vision. I like exploring how these areas can be used to solve real problems and turn ideas into practical applications.
@@ -27,8 +25,8 @@ I'm always curious about what's possible, comfortable learning as I go, and inte
 | [Expense-Tracker](https://github.com/ialishbaimran30/Expense-Tracker) | A web application to manage expenses and track financial records. | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/Expense-Tracker?style=social) |
 | [Task-Manager](https://github.com/ialishbaimran30/Task-Manager) | A student-focused application for organizing and managing tasks. | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/Task-Manager?style=social) |
 | [AI-Disaster-Chatbox](https://github.com/ialishbaimran30/AI-Disaster-Chatbox) | An AI-based chatbot for disaster-related assistance and guidance. | Python | ![Stars](https://img.shields.io/github/stars/ialishbaimran30/AI-Disaster-Chatbox?style=social) |
-| [AI Desktop Assistant](YOUR_AI_ASSISTANT_REPO_LINK) | A desktop assistant that uses voice commands to interact with the system and automate everyday tasks. | Python | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
-| [UniVoice – Complaint Portal](YOUR_COMPLAINT_PORTAL_REPO_LINK) | A complaint management platform where students can submit and track complaints. *(In Progress)* | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
+| [AI Desktop Assistant]((https://github.com/IffaZainab/ai-desktop-assistant)) | A desktop assistant that uses voice commands to interact with the system and automate everyday tasks. | Python | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
+| [UniVoice – Complaint Portal]([YOUR_COMPLAINT_PORTAL_REPO_LINK](https://github.com/ialishbaimran30/Complaint-Portal)) | A complaint management platform where students can submit and track complaints. *(In Progress)* | Python, JavaScript | ![Stars](https://img.shields.io/github/stars/USERNAME/REPOSITORY?style=social) |
 
 <p align="center">
   <a href="https://github.com/ialishbaimran30?tab=repositories">
